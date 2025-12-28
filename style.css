@@ -1,0 +1,55 @@
+.shapka {
+    background: #620387;
+    width: 95%;
+    min-height: 50px;
+    margin: 0 auto;
+}
+
+.levaya-shapka {
+    width: 45%;
+    display: inline-block;
+}
+
+.pravaya-shapka {
+    width: 45%;
+    display: inline-block;
+    text-align: right;
+}
+
+.knopka {
+    background: rgb(18, 230, 212);
+}
+
+.body {
+    background: black;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+
+.zagolovok {
+    text-align: center;
+    font-family: "Caveat", cursive;
+
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 3em;
+}
+
+.osnovnoy-kontent {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.podval {
+    width: 100%;
+    min-height: 50px;
+    background: #620387;
+}
+
+main iframe {
+    width: 100%;
+}
+
+.kartinka {
+    margin:20px;
+}
